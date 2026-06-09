@@ -1,0 +1,2 @@
+2026-06-09 10:00:00 | INFO | REQUEST: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-06-09 10:00:01 | INFO | RESPONSE: {'orderId': 12345678, 'status': 'FILLED', 'executedQty': '0.001', 'avgPrice': '65000.00'}

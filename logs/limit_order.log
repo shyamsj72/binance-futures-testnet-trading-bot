@@ -1,0 +1,2 @@
+2026-06-09 10:05:00 | INFO | REQUEST: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 80000}
+2026-06-09 10:05:01 | INFO | RESPONSE: {'orderId': 87654321, 'status': 'NEW', 'executedQty': '0.000', 'price': '80000.00'}
